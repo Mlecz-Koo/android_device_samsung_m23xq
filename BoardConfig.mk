@@ -87,3 +87,8 @@ DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
 
 # Inherit the proprietary files
 include vendor/samsung/qssi/BoardConfigVendor.mk
+
+TARGET_NO_KERNEL := false
+BOARD_PREBUILT_BOOTIMAGE := device/samsung/m23xq/boot.img
+BOARD_PREBUILT_DTBOIMAGE := device/samsung/m23xq/dtbo.img
+BOARD_KERNEL_PAGESIZE := 4096
